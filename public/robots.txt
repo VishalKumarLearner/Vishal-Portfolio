@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vishalkumarlearner.github.io/Vishal-Portfolio/sitemap.xml
