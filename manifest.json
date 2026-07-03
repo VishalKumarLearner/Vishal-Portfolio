@@ -1,0 +1,17 @@
+{
+  "name": "Vishal Kumar - GA4 & GTM Specialist Portfolio",
+  "short_name": "Vishal Kumar",
+  "description": "Senior Digital Analytics Consultant specializing in Google Analytics 4, Google Tag Manager, and Enhanced Ecommerce",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#4285F4",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
